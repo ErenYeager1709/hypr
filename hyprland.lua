@@ -271,10 +271,11 @@ hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd(ipc .. " panel-toggle launcher"))
 hl.bind(mainMod .. " + L", hl.dsp.exec_cmd(ipc .. " session lock"))
 hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))    -- dwindle only
-hl.bind(mainMod .. "+ O", hl.dsp.exec_cmd(ipc .. " panel-toggle control-center"))
-hl.bind(mainMod .. "+ COMMA", hl.dsp.exec_cmd(ipc .. " settings-toggle"))
+hl.bind(mainMod .. " + O", hl.dsp.exec_cmd(ipc .. " panel-toggle control-center"))
+hl.bind(mainMod .. " + COMMA", hl.dsp.exec_cmd(ipc .. " settings-toggle"))
 hl.bind("ALT + Tab", hl.dsp.exec_cmd(ipc .. " window-switcher"))
-
+hl.bind("Print", hl.dsp.exec_cmd(ipc .. " screenshot-fullscreen"))
+hl.bind(mainMod .. " + Print", hl.dsp.exec_cmd(ipc .. " screenshot-region"))
 
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + left",  hl.dsp.focus({ direction = "left" }))
